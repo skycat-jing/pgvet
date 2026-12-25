@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pgvet"
+version = "0.1.0"
+description = "Static review of PostgreSQL pg_hba.conf and postgresql.conf: trust rules, cleartext passwords, broad grants and disabled SSL."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "skycat-jing" }]
+keywords = ["postgresql", "pg_hba", "security", "database", "static-analysis"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Database",
+]
+dependencies = []
+
+[project.scripts]
+pgvet = "pgvet.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pgvet = ["py.typed"]
