@@ -1,0 +1,6 @@
+# postgresql.conf example with the usual problems
+listen_addresses = '*'
+port = 5432
+ssl = off
+password_encryption = md5
+log_statement = 'none'

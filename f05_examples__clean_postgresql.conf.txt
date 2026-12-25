@@ -1,0 +1,8 @@
+# postgresql.conf without the findings pgvet looks for
+listen_addresses = 'localhost'
+port = 5432
+ssl = on
+ssl_min_protocol_version = 'TLSv1.3'
+password_encryption = 'scram-sha-256'
+log_connections = on
+log_statement = 'ddl'
